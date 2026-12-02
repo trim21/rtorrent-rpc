@@ -37,10 +37,10 @@ docs = [
 dev = [
     "pytest==9.2.0",
     "pytest-github-actions-annotate-failures==0.4.2",
-    "coverage==7.17.2",
+    "coverage==7.18.0",
     'pre-commit==4.7.0; python_version >= "3.12"',
     'sphinx-autobuild==2025.8.25; python_version >= "3.12"',
-    'ty==0.0.100',
+    'ty==0.0.115',
 ]
 
 [project.urls]
